@@ -1,0 +1,22 @@
+{
+  "research_list": [
+    {
+      "name": "Enlightra",
+      "market_position": "Enlightra is a Swiss-American startup that has recently emerged from stealth mode, having successfully raised $15 million from notable investors such as Y Combinator and Runa Capital. The company is focused on transforming data transmission in data centers by introducing light-based solutions that replace traditional copper cables.",
+      "future_outlook": "The market for energy-efficient optical interconnects, which Enlightra operates within, is projected to reach approximately $24 billion by 2030. The technology they are developing is not only innovative but also critical as data demands increase due to AI and cloud computing.",
+      "investment_potential": "Enlightra's unique technology could potentially disrupt traditional data transfer methods. With strategic partnerships forming with data centers and cloud service providers, their focus on scalability and energy efficiency positions them favorably in the deep tech sector."
+    },
+    {
+      "name": "Metropolis",
+      "market_position": "Metropolis is revolutionizing urban living with its AI-powered infrastructure solutions, particularly in the realm of parking and smart city technologies. They recently completed a substantial funding round of $1.6 billion.",
+      "future_outlook": "This funding enables Metropolis to enhance their technology solutions and expand their service offerings dramatically. Their valuation has risen, fostering increased market confidence.",
+      "investment_potential": "Metropolis is strategically positioned for growth with transactions exceeding $5 billion annually across locations. Their partnerships for developing vertiports with Joby Aviation highlight their innovative edge and potential investment attractiveness."
+    },
+    {
+      "name": "Cloover",
+      "market_position": "Cloover is addressing critical challenges in the digital identity space plagued by issues like fraud. It has captured attention for its innovative approach and technology in a competitive landscape projected to grow significantly.",
+      "future_outlook": "Despite the competitiveness, Cloover is recognized for its potential in the market. The digital identity market is anticipated to reach over $80 billion by 2030, offering vast growth opportunities.",
+      "investment_potential": "Cloover's unique offerings grant it a competitive advantage, aiming to streamline processes and improve verification success rates. This positions them well to benefit from the rising demand for online security and fraud prevention."
+    }
+  ]
+}

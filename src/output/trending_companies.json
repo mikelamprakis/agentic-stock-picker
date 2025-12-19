@@ -1,0 +1,19 @@
+{
+  "companies": [
+    {
+      "name": "Enlightra",
+      "ticker": "N/A",
+      "reason": "This Swiss-American deeptech startup has just come out of stealth mode, raising $15 million in funding led by Y Combinator and Runa Capital. Enlightra aims to revolutionize data transfer by replacing copper cables with light-based solutions in data centers, which could significantly enhance data transmission speeds and efficiency."
+    },
+    {
+      "name": "Metropolis",
+      "ticker": "N/A",
+      "reason": "Recently securing an impressive $1.1 billion in funding, Metropolis is focused on transforming urban living through technology-driven infrastructure solutions. This funding is positioned to expand its operations and enhance its service offerings in smart cities."
+    },
+    {
+      "name": "Cloover",
+      "ticker": "N/A",
+      "reason": "A newly funded startup that recently gained attention for its innovative approach to tackling digital identity verification challenges. Cloover is recognized as one of the top pre-seed funded startups in October, indicating a strong market interest in its solutions."
+    }
+  ]
+}
